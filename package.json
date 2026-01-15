@@ -1,0 +1,25 @@
+{
+  "name": "to-do-app",
+  "version": "1.0.0",
+  "description": "to do list for ADHD organization.",
+  "homepage": "https://github.com/KilsySal/to-do-app#readme",
+  "bugs": {
+    "url": "https://github.com/KilsySal/to-do-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KilsySal/to-do-app.git"
+  },
+  "license": "ISC",
+  "author": "kilsy salazar",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon --ext js,css,html --exec electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "nodemon": "^3.1.11"
+  }
+}
